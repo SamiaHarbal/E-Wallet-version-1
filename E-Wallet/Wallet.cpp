@@ -45,7 +45,11 @@ void Wallet::afficher() const
 	cout << "Solde:" << solde << endl;
 	cout << "Devise:" << devise << endl;
 }
-
+void Wallet::afficherNbWallets()
+{
+	cout << "Nombre total de wallets : "
+		<< nbWallets << endl;
+}
 Wallet::~Wallet()
 {
 }

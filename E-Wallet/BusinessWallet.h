@@ -3,9 +3,10 @@
 class BusinessWallet :
    virtual public StandardWallet
 {
-private:
+protected:
 	string nomEntreprise;
 	int nbTransactionsPro;
+
 public:
 	BusinessWallet(string titulaire, double solde, string devise, string nomEnteprise);
 	void afficherType()const override;

@@ -3,8 +3,9 @@
 class PremiumWallet :
    virtual public StandardWallet
 {
-private:
+protected:
 	double cashbackCumule;
+	
 public:
 	PremiumWallet(string titulaire, double solde, string devise);
 	void afficherType()const override;

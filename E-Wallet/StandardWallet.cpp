@@ -9,6 +9,9 @@ void StandardWallet::afficher() const
 {
 	cout << "standard" << endl;
 }
+void StandardWallet::afficherType()const {
+	cout << "Type:Standard" << endl;
+}
 
 double StandardWallet::calculerFrais(double montant) const
 {
@@ -39,7 +42,7 @@ bool StandardWallet::payer(double montant, string beneficiaire)
 	return false;
 }
 
-bool StandardWallet::tranferer(double montant, Wallet& destination)
+bool StandardWallet::transferer(double montant, Wallet& destination)
 {
 	if(montant<=0)
 	return false;

@@ -6,10 +6,11 @@ class StandardWallet :
 public:
     StandardWallet(string titulaire, double solde, string devise);
     void afficher()const override;
+    void afficherType() const override;
     double calculerFrais(double montant)const override;
     virtual bool payer(double montant);
     virtual bool payer(double montant, string beneficiaire);
-    bool tranferer(double montant, Wallet& destination);
+    bool transferer(double montant, Wallet& destination);
 
 };
 

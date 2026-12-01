@@ -17,6 +17,27 @@ double PremiumBusinessWallet::calculerFrais(double montant) const
 
 bool PremiumBusinessWallet::payer(double montant)
 {
-	return false;
+	return PremiumWallet::payer(montant);
 }
+
+bool PremiumBusinessWallet::payer(double montant, string benefifiare)
+{
+	return PremiumWallet::payer(montant ,benefifiare);
+}
+
+void PremiumBusinessWallet::afficher() const
+{
+    Wallet::afficher();
+
+    cout << "Cashback cumule : "
+        << cashbackCumule << endl;
+
+    cout << "Nom entreprise : "
+        << nomEntreprise << endl;
+
+    cout << "Nombre de transactions pro : "
+        << nbTransactionsPro << endl;
+}
+
+
 

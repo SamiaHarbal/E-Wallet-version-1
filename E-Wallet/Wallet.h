@@ -17,6 +17,7 @@ public:
 	double consulter()const;
 	virtual void afficher()const;
 	virtual void afficherType()const = 0;
+	static void afficherNbWallets();
 	virtual double calculerFrais(double montant)const=0;
 	virtual ~Wallet();
 
